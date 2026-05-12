@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "298182186341",
+    "project_id": "medai-assistant-eaa8d",
+    "storage_bucket": "medai-assistant-eaa8d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:298182186341:android:d81a8a94b81272d40f7d8c",
+        "android_client_info": {
+          "package_name": "com.medai.assist"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAFeofc8WuLuszajYYS2mTDq4HbF_lH7Lk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

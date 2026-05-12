@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 10
+names: ['Acne', 'Blackheads', 'Dark-Spots', 'Dry-Skin', 'Englarged-Pores', 'Eyebags', 'Oily-Skin', 'Skin-Redness', 'Whiteheads', 'Wrinkles']
+
+roboflow:
+  workspace: aruzhans-workspace-qioj5
+  project: skin-problem-detection-relabel-clean3-g7s3p
+  version: 1
+  license: CC BY 4.0
+  url: https://app.roboflow.com/aruzhans-workspace-qioj5/skin-problem-detection-relabel-clean3-g7s3p/1

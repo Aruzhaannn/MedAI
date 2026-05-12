@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MedAI Assist</string>
+    <string name="app_description">Ваш интеллектуальный помощник по здоровью</string>
+
+    <!-- Auth -->
+    <string name="sign_in">Войти</string>
+    <string name="sign_up">Регистрация</string>
+    <string name="email">Электронная почта</string>
+    <string name="password">Пароль</string>
+    <string name="confirm_password">Подтвердите пароль</string>
+    <string name="full_name">Полное имя</string>
+    <string name="forgot_password">Забыли пароль?</string>
+    <string name="no_account">Нет аккаунта?</string>
+    <string name="already_account">Уже есть аккаунт?</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Главная</string>
+    <string name="nav_appointments">Записи</string>
+    <string name="nav_ai_tools">ИИ</string>
+    <string name="nav_doctors">Врачи</string>
+    <string name="nav_profile">Профиль</string>
+
+    <!-- Home -->
+    <string name="good_morning">Доброе утро!</string>
+    <string name="hero_title">Ваше&#160;здоровье&#160;–\nнаш приоритет</string>
+    <string name="hero_subtitle">Интеллектуальная помощь в вопросах здоровья всегда под рукой.</string>
+    <string name="explore_now">Узнать больше</string>
+    <string name="our_services">Наши услуги</string>
+    <string name="see_all">Все</string>
+    <string name="health_overview">Обзор здоровья</string>
+    <string name="analyses_done">Анализы</string>
+    <string name="doctors_saved">Врачи</string>
+    <string name="top_doctors">Лучшие врачи</string>
+    <string name="view_all">Все</string>
+    <string name="health_tips">Советы по здоровью</string>
+    <string name="reviews">отзывов</string>
+
+    <!-- Services -->
+    <string name="service_skin_title">Кожа ИИ</string>
+    <string name="service_skin_sub">Дерматология</string>
+    <string name="service_symptom_title">Симптомы</string>
+    <string name="service_symptom_sub">Проверка симптомов</string>
+    <string name="service_chat_title">МедЧат</string>
+    <string name="service_chat_sub">Задать вопрос</string>
+    <string name="service_doctors_title">Врачи</string>
+    <string name="service_doctors_sub">Записаться</string>
+
+    <!-- Health Tips Content -->
+    <string name="tip_water_title">Пейте воду</string>
+    <string name="tip_water_desc">Выпивайте минимум 8 стаканов воды в день.</string>
+    <string name="tip_exercise_title">Занимайтесь спортом</string>
+    <string name="tip_exercise_desc">30 минут умеренной активности каждый день.</string>
+    <string name="tip_sleep_title">Здоровый сон</string>
+    <string name="tip_sleep_desc">Спите 7–9 часов каждую ночь.</string>
+
+    <!-- Skin Disease -->
+    <string name="skin_disease_title">ИИ Анализ кожи</string>
+    <string name="skin_info_text">Загрузите или сделайте чёткое фото поражения кожи. Наша ИИ модель обучена на наборе данных HAM10000.</string>
+    <string name="skin_upload_hint">Нажмите для загрузки или съёмки</string>
+    <string name="skin_upload_formats">Поддерживаемые форматы: JPG, PNG</string>
+    <string name="skin_button_upload">Загрузить</string>
+    <string name="skin_button_camera">Камера</string>
+    <string name="skin_analyze_button">Анализировать</string>
+    <string name="skin_analyzing">Анализируется…</string>
+    <string name="skin_disclaimer">Этот ИИ инструмент даёт только предварительную информацию. Для диагноза и лечения всегда консультируйтесь с дерматологом.</string>
+    <string name="skin_result_title">Результат ИИ анализа</string>
+    <string name="skin_confidence">уверенность</string>
+    <string name="skin_predicted_condition">Предполагаемое состояние</string>
+    <string name="skin_about_condition">Об этом состоянии:</string>
+    <string name="skin_confidence_level">Уровень уверенности</string>
+    <string name="skin_find_dermatologist">Найти дерматолога</string>
+    <string name="skin_capture_success">Фото успешно сделано</string>
+    <string name="skin_permission_required">Для съёмки необходимо разрешение камеры</string>
+
+    <!-- Symptom Checker -->
+    <string name="symptom_title">Проверка симптомов</string>
+    <string name="symptom_input_label">Введите симптом</string>
+    <string name="symptom_input_placeholder">например, жар, головная боль…</string>
+    <string name="symptom_common_title">Частые симптомы</string>
+    <string name="symptom_selected_title">Выбранные симптомы</string>
+    <string name="symptom_clear_all">Очистить всё</string>
+    <string name="symptom_analyze_button">Анализировать симптомы</string>
+    <string name="symptom_analyzing">Анализируются симптомы…</string>
+    <string name="symptom_possible_conditions">Возможные заболевания</string>
+    <string name="symptom_results_desc">По вашим %1$d симптомам найдены возможные заболевания:</string>
+    <string name="symptom_disclaimer">Это не медицинский диагноз. Обратитесь к врачу для оценки и лечения.</string>
+
+    <!-- Chat -->
+    <string name="chat_title">Медицинский помощник</string>
+    <string name="chat_online">В сети</string>
+    <string name="chat_typing">Печатает…</string>
+    <string name="chat_clear">Очистить чат</string>
+    <string name="chat_input_placeholder">Задайте вопрос о здоровье…</string>
+
+    <!-- Doctors -->
+    <string name="doctors_title">Поиск врачей</string>
+    <string name="search_hint">Поиск врачей, специальностей…</string>
+    <string name="book_appointment">Записаться на приём</string>
+    <string name="specialty_all">Все</string>
+    <string name="specialty_general">Терапевт</string>
+    <string name="specialty_dermatologist">Дерматолог</string>
+    <string name="specialty_cardiologist">Кардиолог</string>
+    <string name="specialty_neurologist">Невролог</string>
+    <string name="specialty_orthopedist">Ортопед</string>
+    <string name="specialty_ophthalmologist">Офтальмолог</string>
+    <string name="specialty_gastroenterologist">Гастроэнтеролог</string>
+    <string name="specialists_found">Найдено специалистов: %1$d</string>
+    <string name="sort_by_rating">Сортировка: Рейтинг</string>
+    <string name="chat">Чат</string>
+    <string name="patients">Пациентов</string>
+    <string name="experience">Стаж</string>
+    <string name="rating">Рейтинг</string>
+    <string name="years_unit">лет</string>
+
+    <!-- Appointments -->
+    <string name="appointments_title">Мои записи</string>
+    <string name="upcoming">Предстоящие</string>
+    <string name="completed">Завершённые</string>
+    <string name="cancelled">Отменённые</string>
+
+    <!-- Profile -->
+    <string name="profile_title">Профиль</string>
+    <string name="profile_edit">Редактировать</string>
+    <string name="profile_stats_analyses">Анализы</string>
+    <string name="profile_stats_upcoming">Записи</string>
+    <string name="profile_stats_favorites">Избранное</string>
+    <string name="profile_stats_visits">Визиты</string>
+    <string name="profile_account">Аккаунт</string>
+    <string name="profile_personal_info">Личная информация</string>
+    <string name="profile_personal_sub">Имя, email, телефон</string>
+    <string name="profile_medical_history">Медицинская карта</string>
+    <string name="profile_medical_sub">Болезни и лекарства</string>
+    <string name="profile_saved_doctors">Сохранённые врачи</string>
+    <string name="profile_saved_sub">Ваши любимые специалисты</string>
+    <string name="profile_settings">Настройки</string>
+    <string name="profile_notifications">Уведомления</string>
+    <string name="profile_notif_sub">Напоминания о записях</string>
+    <string name="profile_dark_mode">Тёмный режим</string>
+    <string name="profile_dark_sub">Изменить тему</string>
+    <string name="profile_language">Язык</string>
+    <string name="profile_support">Поддержка</string>
+    <string name="profile_help">Помощь и FAQ</string>
+    <string name="profile_help_sub">Помощь по использованию</string>
+    <string name="profile_privacy">Политика конфиденциальности</string>
+    <string name="profile_privacy_sub">Как мы обрабатываем данные</string>
+    <string name="profile_terms">Условия использования</string>
+    <string name="profile_terms_sub">Правила использования приложения</string>
+    <string name="profile_about">О MedAI Assist</string>
+    <string name="profile_version">Версия 1.0.0</string>
+    <string name="sign_out">Выйти</string>
+    <string name="logout_confirm">Вы уверены, что хотите выйти из MedAI Assist?</string>
+    <string name="cancel">Отмена</string>
+
+    <!-- Errors -->
+    <string name="error_network">Ошибка сети. Проверьте подключение.</string>
+    <string name="error_generic">Что-то пошло не так. Попробуйте снова.</string>
+    <string name="error_image_load">Не удалось загрузить изображение.</string>
+</resources>
